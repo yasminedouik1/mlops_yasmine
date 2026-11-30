@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+model.pkl
+mlruns/
+mlflow.db
+# TP5 : le modèle exporté (model/) est versionné pour que le build Docker marche après un clone
+!model/model.pkl
+token_github.txt
+.history
