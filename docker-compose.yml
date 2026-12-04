@@ -20,6 +20,7 @@ services:
       MODEL_URI: models:/churn-model@champion
     depends_on:
       - mlflow
+    restart: on-failure
 
 volumes:
   mlflow-data:
